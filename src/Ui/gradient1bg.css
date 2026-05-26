@@ -1,0 +1,13 @@
+body{
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(120deg,#050814,#0b1c2c,#1b4f72,#4fb0e6,#0a2a3a,#06101f);
+  background-size:400% 400%;
+  animation:flow 10s ease-in-out infinite;
+}
+
+@keyframes flow{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
