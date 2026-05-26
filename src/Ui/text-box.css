@@ -1,0 +1,96 @@
+input, textarea{
+  outline:none;
+  border:none;
+  -webkit-appearance:none;
+  appearance:none;
+}
+
+input:focus, textarea:focus{
+  outline:none;
+  box-shadow:none;
+}
+
+.box{
+  width:18rem;
+  padding:1rem 1.2rem;
+  font-size:1.1rem;
+  color:#d6ecff;
+  background:linear-gradient(135deg,#0b1a2a,#163a5a,#4fb0e6,#0a2a3a);
+  background-size:300% 300%;
+  border-radius:1rem;
+  box-shadow:
+    0 1rem 2rem rgba(0,0,0,0.5),
+    inset 0 0 1.5rem rgba(120,200,255,0.15);
+  transition:transform .3s ease, box-shadow .3s ease, background-position .6s ease;
+}
+
+.box:focus{
+  transform:translateY(-0.2rem) scale(1.02);
+  background-position:100% 50%;
+  box-shadow:
+    0 1.5rem 3rem rgba(0,0,0,0.6),
+    0 0 2rem rgba(80,160,255,0.4),
+    inset 0 0 2rem rgba(120,200,255,0.25);
+}
+
+.box-soft{
+  background:radial-gradient(circle at 30% 30%,#2b4c8a,#0b1633,#070b18);
+}
+
+.box-metal{
+  background:linear-gradient(120deg,#0a2a3a,#5fb3e6,#d6f0ff,#1b4f72);
+  background-size:250% 250%;
+}
+
+.box-glow{
+  background:linear-gradient(90deg,#0b1c2c,#4fb0e6,#eaf6ff,#1b4f72);
+  background-size:300% 300%;
+  box-shadow:
+    0 0 1rem rgba(80,160,255,0.4),
+    0 0 3rem rgba(40,100,200,0.3),
+    inset 0 0 1.5rem rgba(120,200,255,0.2);
+}
+
+.box-ghost{
+  background:transparent;
+  border:0.15rem solid rgba(120,200,255,0.4);
+  backdrop-filter:blur(0.6rem);
+}
+
+.box-ice{
+  background:linear-gradient(135deg,#e6f4ff,#4fb0e6,#0a1a33);
+  color:#081a2a;
+  font-weight:600;
+}
+
+.box-dark{
+  background:radial-gradient(circle at 50% 50%,#0e2f4f,#06101f,#02050c);
+}
+
+.box-aurora{
+  background:linear-gradient(120deg,#0b1c2c,#4fb0e6,#eaf6ff,#5fb3e6,#0a2a3a);
+  background-size:400% 400%;
+  animation:move 6s ease-in-out infinite;
+}
+
+.box-flat{
+  background:#0b1c2c;
+  border:0.1rem solid #4fb0e6;
+}
+
+.box-ring{
+  background:transparent;
+  border:0.2rem solid #4fb0e6;
+  box-shadow:0 0 2rem rgba(80,160,255,0.3);
+}
+
+.box-softglow{
+  background:linear-gradient(135deg,#1b4f72,#4fb0e6,#0b1c2c);
+  box-shadow:0 0 3rem rgba(80,160,255,0.2);
+}
+
+@keyframes move{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
