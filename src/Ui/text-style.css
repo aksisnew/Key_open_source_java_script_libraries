@@ -1,0 +1,658 @@
+.text-blue-evening {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.12rem;
+  background: linear-gradient(180deg, #d7e6ff, #6ea8ff, #1b2f5c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 1rem rgba(110, 168, 255, 0.25),
+    0 0 2rem rgba(40, 90, 180, 0.2);
+}
+
+.text-metallic-blue {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.15rem;
+  background: linear-gradient(120deg, #eaf6ff, #5fb3e6, #0a2a3a, #bfe6ff);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: metallicShift 6s ease-in-out infinite;
+  text-shadow:
+    0 0 1rem rgba(95, 179, 230, 0.3),
+    0 0 2.5rem rgba(20, 80, 140, 0.25);
+}
+
+.text-deep-ocean {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.18rem;
+  color: #cfe9ff;
+  text-shadow:
+    0 0 1rem rgba(80, 160, 255, 0.35),
+    0 0 3rem rgba(10, 30, 60, 0.8);
+}
+
+.text-liquid-glow {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.14rem;
+  background: linear-gradient(90deg, #e8f7ff, #4fb0e6, #0b1c2c, #a6dcff);
+  background-size: 250% 250%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: liquidText 7s ease-in-out infinite;
+  text-shadow:
+    0 0 1rem rgba(79, 176, 230, 0.35),
+    0 0 2rem rgba(0, 60, 120, 0.3);
+}
+
+.text-glass-blue {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  color: rgba(200, 230, 255, 0.85);
+  text-shadow:
+    0 0 1rem rgba(120, 200, 255, 0.25),
+    0 0 2rem rgba(10, 40, 80, 0.4);
+  backdrop-filter: blur(0.5rem);
+}
+
+@keyframes metallicShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes liquidText {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+.text-neon-ice {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.16rem;
+  color: #dff3ff;
+  text-shadow:
+    0 0 0.5rem rgba(120, 200, 255, 0.6),
+    0 0 1.5rem rgba(80, 160, 255, 0.5),
+    0 0 3rem rgba(20, 90, 180, 0.4);
+}
+
+.text-aqua-metal {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.14rem;
+  background: linear-gradient(110deg, #0b2a3a, #4fb0e6, #d6f0ff, #1b4f72);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: aquaFlow 6s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(79, 176, 230, 0.25);
+}
+
+.text-frozen-glass {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.12rem;
+  color: rgba(210, 240, 255, 0.75);
+  text-shadow:
+    0 0 1rem rgba(180, 220, 255, 0.35),
+    0 0 2rem rgba(0, 40, 90, 0.5);
+  filter: drop-shadow(0 0 1rem rgba(120, 200, 255, 0.2));
+}
+
+.text-deep-space-blue {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.18rem;
+  background: radial-gradient(circle, #e6f4ff, #5aa9ff, #0a1a33);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 3rem rgba(80, 160, 255, 0.25),
+    0 0 6rem rgba(10, 30, 80, 0.5);
+}
+
+.text-surf-metal {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.14rem;
+  background: linear-gradient(135deg, #dff6ff, #3ea6d6, #0b2a3a);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: surfFlow 5s ease-in-out infinite;
+  text-shadow:
+    0 0 1rem rgba(62, 166, 214, 0.4),
+    0 0 2.5rem rgba(10, 40, 80, 0.3);
+}
+
+.text-electric-blue-glow {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.2rem;
+  color: #bfe6ff;
+  text-shadow:
+    0 0 0.8rem rgba(100, 180, 255, 0.8),
+    0 0 2rem rgba(60, 140, 255, 0.6),
+    0 0 4rem rgba(20, 80, 200, 0.4);
+}
+
+.text-aurora-blue {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.15rem;
+  background: linear-gradient(90deg, #d6f2ff, #4fb0e6, #0b1c2c, #a6dcff, #5fb3e6);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: auroraMove 7s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(100, 200, 255, 0.25);
+}
+
+@keyframes aquaFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes surfFlow {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes auroraMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.text-cyber-ocean {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.18rem;
+  background: linear-gradient(135deg, #0b1c2c, #4fb0e6, #e8f7ff, #1a4b6b);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: cyberFlow 6s ease-in-out infinite;
+  text-shadow:
+    0 0 1rem rgba(79, 176, 230, 0.35),
+    0 0 3rem rgba(10, 40, 80, 0.4);
+}
+
+.text-ice-prism {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.14rem;
+  background: linear-gradient(120deg, #e6f4ff, #7cc7ff, #0a2a3a, #cfe9ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 1rem rgba(140, 210, 255, 0.5),
+    0 0 2.5rem rgba(40, 120, 200, 0.35),
+    0 0 5rem rgba(10, 40, 90, 0.25);
+  filter: drop-shadow(0 0 1rem rgba(120, 200, 255, 0.2));
+}
+
+.text-liquid-aurora {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.2rem;
+  background: linear-gradient(90deg, #e8f7ff, #4fb0e6, #0b1c2c, #5fb3e6, #d6f0ff);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: liquidAurora 7s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(79, 176, 230, 0.3),
+    0 0 4rem rgba(10, 60, 120, 0.25);
+}
+
+.text-midnight-blue-glow {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.16rem;
+  color: #d6e6ff;
+  text-shadow:
+    0 0 1rem rgba(100, 160, 255, 0.4),
+    0 0 3rem rgba(30, 80, 160, 0.5),
+    0 0 6rem rgba(5, 20, 60, 0.7);
+}
+
+.text-metal-wave {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.15rem;
+  background: linear-gradient(110deg, #0a2a3a, #5fb3e6, #dff6ff, #1b4f72, #0b1c2c);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: metalWave 5.5s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(95, 179, 230, 0.3);
+}
+
+.text-glacier-light {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.12rem;
+  color: #eaf6ff;
+  text-shadow:
+    0 0 0.8rem rgba(180, 230, 255, 0.6),
+    0 0 2rem rgba(120, 200, 255, 0.35),
+    0 0 4rem rgba(20, 80, 140, 0.25);
+  filter: blur(0.2px);
+}
+
+.text-deep-blue-hologram {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.18rem;
+  background: linear-gradient(180deg, #e6f4ff, #4fb0e6, #0b1c2c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 1rem rgba(79, 176, 230, 0.4),
+    0 0 3rem rgba(10, 40, 80, 0.6);
+  transform: translateZ(0);
+}
+
+@keyframes cyberFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes liquidAurora {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes metalWave {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.text-blue-void {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.2rem;
+  background: radial-gradient(circle at 30% 30%, #e6f4ff, #4fb0e6, #06101f 70%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 1rem rgba(120, 200, 255, 0.4),
+    0 0 3rem rgba(10, 40, 90, 0.6);
+}
+
+.text-sky-metal-flow {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.16rem;
+  background: linear-gradient(45deg, #0b1c2c, #5fb3e6, #eaf6ff, #1b4f72);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: skyFlow 6s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(95, 179, 230, 0.35),
+    0 0 4rem rgba(10, 50, 120, 0.25);
+}
+
+.text-ice-storm {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.18rem;
+  color: #dff3ff;
+  text-shadow:
+    0 0 0.8rem rgba(150, 220, 255, 0.8),
+    0 0 2rem rgba(80, 160, 255, 0.6),
+    0 0 5rem rgba(20, 60, 140, 0.4),
+    0 0 8rem rgba(10, 20, 60, 0.5);
+}
+
+.text-azure-mirror {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.14rem;
+  background: linear-gradient(120deg, #e8f7ff, #4fb0e6, #0a2a3a, #d6f0ff, #1b4f72);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: azureShift 7s ease-in-out infinite;
+  text-shadow:
+    0 0 1rem rgba(79, 176, 230, 0.3);
+}
+
+.text-deepwave-glow {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.18rem;
+  color: #cfe9ff;
+  text-shadow:
+    0 0 1rem rgba(60, 140, 220, 0.5),
+    0 0 3rem rgba(20, 80, 160, 0.6),
+    0 0 6rem rgba(5, 20, 60, 0.7);
+}
+
+.text-holographic-blue {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.2rem;
+  background: linear-gradient(90deg, #d6f2ff, #4fb0e6, #0b1c2c, #5fb3e6, #eaf6ff);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoShift 8s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(100, 200, 255, 0.25);
+}
+
+.text-frostwave {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.15rem;
+  color: rgba(220, 245, 255, 0.9);
+  text-shadow:
+    0 0 1rem rgba(140, 220, 255, 0.6),
+    0 0 2.5rem rgba(60, 140, 220, 0.4),
+    0 0 5rem rgba(10, 40, 100, 0.3);
+  filter: drop-shadow(0 0 1rem rgba(120, 200, 255, 0.25));
+}
+
+.text-oceanic-neon {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.2rem;
+  background: linear-gradient(135deg, #eaf6ff, #4fb0e6, #0a1a33);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 0.8rem rgba(100, 200, 255, 0.7),
+    0 0 2rem rgba(60, 140, 255, 0.5),
+    0 0 4rem rgba(10, 30, 90, 0.4);
+}
+
+@keyframes skyFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes azureShift {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes holoShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.text-arctic-core {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.2rem;
+  background: radial-gradient(circle at 40% 40%, #eaf6ff, #4fb0e6, #081a2a 75%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 1rem rgba(160, 220, 255, 0.6),
+    0 0 3rem rgba(60, 140, 220, 0.5),
+    0 0 6rem rgba(10, 30, 80, 0.6);
+}
+
+.text-blue-ripple {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.16rem;
+  background: linear-gradient(90deg, #0b1c2c, #4fb0e6, #eaf6ff, #1b4f72, #0b1c2c);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rippleFlow 6s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(79, 176, 230, 0.35),
+    0 0 4rem rgba(10, 60, 120, 0.25);
+}
+
+.text-ice-aurora-edge {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.18rem;
+  color: #dff3ff;
+  text-shadow:
+    0 0 0.8rem rgba(120, 200, 255, 0.9),
+    0 0 2rem rgba(80, 160, 255, 0.7),
+    0 0 4rem rgba(40, 100, 200, 0.5),
+    0 0 8rem rgba(10, 20, 60, 0.6);
+}
+
+.text-cobalt-shimmer {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.15rem;
+  background: linear-gradient(120deg, #0a2a3a, #5fb3e6, #d6f0ff, #0b1c2c);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: cobaltShift 5.5s ease-in-out infinite;
+  text-shadow:
+    0 0 1rem rgba(95, 179, 230, 0.4),
+    0 0 3rem rgba(20, 80, 140, 0.3);
+}
+
+.text-midnight-glacier {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.2rem;
+  background: linear-gradient(180deg, #eaf6ff, #4fb0e6, #0a1a33);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 2rem rgba(120, 200, 255, 0.4),
+    0 0 5rem rgba(20, 60, 120, 0.5),
+    0 0 8rem rgba(5, 10, 30, 0.7);
+}
+
+.text-ocean-prism-flare {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.16rem;
+  background: linear-gradient(135deg, #e8f7ff, #4fb0e6, #0b2a3a, #d6f0ff, #1b4f72);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: prismFlare 7s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(79, 176, 230, 0.3),
+    0 0 4rem rgba(10, 50, 120, 0.25);
+}
+
+.text-frost-electric {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.18rem;
+  color: #e6f4ff;
+  text-shadow:
+    0 0 1rem rgba(140, 220, 255, 0.8),
+    0 0 3rem rgba(80, 160, 255, 0.6),
+    0 0 6rem rgba(20, 60, 140, 0.5),
+    0 0 10rem rgba(10, 20, 60, 0.6);
+}
+
+.text-liquid-cobalt {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.2rem;
+  background: linear-gradient(90deg, #eaf6ff, #4fb0e6, #0b1c2c, #5fb3e6);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: liquidCobalt 6.5s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(79, 176, 230, 0.35);
+}
+
+@keyframes rippleFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes cobaltShift {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes prismFlare {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes liquidCobalt {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+.text-abyss-lumina {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.22rem;
+  background: radial-gradient(circle at 50% 50%, #eaf6ff, #4fb0e6, #020814 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 1rem rgba(160, 220, 255, 0.5),
+    0 0 3rem rgba(60, 140, 220, 0.4),
+    0 0 7rem rgba(10, 20, 60, 0.7);
+}
+
+.text-cyan-tide-metal {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.16rem;
+  background: linear-gradient(120deg, #0b1c2c, #4fb0e6, #eaf6ff, #1b4f72, #0a2a3a);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: cyanTide 6s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(79, 176, 230, 0.35),
+    0 0 4rem rgba(10, 60, 120, 0.25);
+}
+
+.text-ice-bloom {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.18rem;
+  color: #e6f4ff;
+  text-shadow:
+    0 0 0.8rem rgba(180, 240, 255, 0.9),
+    0 0 2rem rgba(120, 200, 255, 0.7),
+    0 0 4rem rgba(60, 140, 220, 0.5),
+    0 0 8rem rgba(10, 30, 80, 0.6);
+}
+
+.text-glacier-matrix {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.2rem;
+  background: linear-gradient(90deg, #eaf6ff, #5fb3e6, #0b1c2c, #d6f0ff, #1b4f72);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glacierMatrix 7s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(95, 179, 230, 0.3),
+    0 0 5rem rgba(10, 50, 120, 0.25);
+}
+
+.text-nebula-blueflare {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.22rem;
+  background: linear-gradient(135deg, #e6f4ff, #4fb0e6, #0a1a33, #5fb3e6, #eaf6ff);
+  background-size: 450% 450%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: nebulaFlare 8s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(120, 200, 255, 0.35),
+    0 0 5rem rgba(30, 80, 160, 0.25),
+    0 0 9rem rgba(10, 20, 60, 0.5);
+}
+
+.text-frostwave-cascade {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.18rem;
+  color: #dff3ff;
+  text-shadow:
+    0 0 1rem rgba(140, 220, 255, 0.7),
+    0 0 3rem rgba(80, 160, 255, 0.5),
+    0 0 6rem rgba(40, 100, 200, 0.4),
+    0 0 10rem rgba(10, 30, 80, 0.6);
+  filter: drop-shadow(0 0 1rem rgba(120, 200, 255, 0.25));
+}
+
+.text-aquatic-hologram {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.2rem;
+  background: linear-gradient(180deg, #eaf6ff, #4fb0e6, #0b1c2c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 1rem rgba(79, 176, 230, 0.5),
+    0 0 3rem rgba(10, 60, 120, 0.6),
+    0 0 6rem rgba(5, 10, 30, 0.8);
+}
+
+.text-polar-shimmercore {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.22rem;
+  background: linear-gradient(110deg, #ffffff, #4fb0e6, #0b1c2c, #eaf6ff);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: polarShimmer 7s ease-in-out infinite;
+  text-shadow:
+    0 0 2rem rgba(180, 240, 255, 0.4),
+    0 0 4rem rgba(60, 140, 220, 0.3);
+}
+
+@keyframes cyanTide {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes glacierMatrix {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes nebulaFlare {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes polarShimmer {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
